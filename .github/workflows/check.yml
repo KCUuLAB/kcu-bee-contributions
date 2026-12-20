@@ -9,3 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5.0.1
       - run: python3 bee.py --test
+      - name: The action itself, with a real calendar
+        uses: ./
+        with: { user: "${{ github.repository_owner == 'KCUuLAB' && 'kachauu' || github.repository_owner }}", config: examples/night.json, out: out }
+      - run: ls -l out && test -s out/bee-dark.svg && test -s out/bee-light.svg && test -s out/bee-static.svg
