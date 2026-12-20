@@ -1,0 +1,31 @@
+{
+  "bee": "night",
+  "speed": 1.2,
+  "initials": "AB",
+  "dark": {
+    "cells": [
+      "#161b22",
+      "#1d2d50",
+      "#2f4f9e",
+      "#7aa2ff",
+      "#dfe8ff"
+    ],
+    "border": "#222a3a",
+    "hive": "#7aa2ff",
+    "hive_line": "#2f4f9e",
+    "hive_inside": "#10162b"
+  },
+  "light": {
+    "cells": [
+      "#eef2fb",
+      "#c3d2fb",
+      "#7aa2ff",
+      "#2f4f9e",
+      "#1d2d50"
+    ],
+    "border": "#d5ddf0",
+    "hive": "#7aa2ff",
+    "hive_line": "#2f4f9e",
+    "hive_inside": "#eef2fb"
+  }
+}

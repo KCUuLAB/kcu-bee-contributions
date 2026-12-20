@@ -1,0 +1,14 @@
+name: KCU Bee Contributions
+description: Draws a bee that collects pollen on your real GitHub contributions, for your profile README.
+author: KCU Lab
+branding: { icon: hexagon, color: yellow }
+inputs:
+  user: { description: GitHub user name, required: false, default: "${{ github.repository_owner }}" }
+  config: { description: Path to a JSON file with your settings, required: false, default: "" }
+  out: { description: Folder for the three SVG files, required: false, default: bee }
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env: { BEE_USER: "${{ inputs.user }}", BEE_CONFIG: "${{ inputs.config }}", BEE_OUT: "${{ inputs.out }}" }
+      run: python3 "$GITHUB_ACTION_PATH/bee.py" "$BEE_USER" -o "$BEE_OUT" ${BEE_CONFIG:+-c "$BEE_CONFIG"}
