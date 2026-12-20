@@ -37,6 +37,21 @@ Chaque cellule est un vrai jour. Pas de jeton, pas de serveur, pas de pistage : 
 
 Crée un `bee.json` et indique-le avec `config: bee.json`. Tous les réglages sont facultatifs.
 
+Un exemple complet :
+
+```json
+{
+  "bee": "bumble",
+  "hive": "skep",
+  "speed": 0.8,
+  "bee_size": 1.2,
+  "flowers": 40,
+  "initials": "AB",
+  "months": "names",
+  "stats": true
+}
+```
+
 | Réglage | Valeurs | Par défaut |
 |---|---|---|
 | `bee` | `honey`, `bumble`, `night` | `honey` |

@@ -37,6 +37,21 @@ Cada célula é um dia real. Sem token, sem servidor, sem rastreamento: um arqui
 
 Crie um `bee.json` e aponte para ele com `config: bee.json`. Todas as definições são opcionais.
 
+Um exemplo completo:
+
+```json
+{
+  "bee": "bumble",
+  "hive": "skep",
+  "speed": 0.8,
+  "bee_size": 1.2,
+  "flowers": 40,
+  "initials": "AB",
+  "months": "names",
+  "stats": true
+}
+```
+
 | Definição | Valores | Padrão |
 |---|---|---|
 | `bee` | `honey`, `bumble`, `night` | `honey` |

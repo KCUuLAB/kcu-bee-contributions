@@ -37,6 +37,21 @@ Cada celda es un día real. Sin token, sin servidor, sin rastreo: un archivo Pyt
 
 Crea un `bee.json` e indícalo con `config: bee.json`. Todos los ajustes son opcionales.
 
+Un ejemplo completo:
+
+```json
+{
+  "bee": "bumble",
+  "hive": "skep",
+  "speed": 0.8,
+  "bee_size": 1.2,
+  "flowers": 40,
+  "initials": "AB",
+  "months": "names",
+  "stats": true
+}
+```
+
 | Ajuste | Valores | Por defecto |
 |---|---|---|
 | `bee` | `honey`, `bumble`, `night` | `honey` |

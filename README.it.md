@@ -37,6 +37,21 @@ Ogni cella è un giorno reale. Nessun token, nessun server, nessun tracciamento:
 
 Crea un `bee.json` e indicalo con `config: bee.json`. Ogni impostazione è facoltativa.
 
+Un esempio completo:
+
+```json
+{
+  "bee": "bumble",
+  "hive": "skep",
+  "speed": 0.8,
+  "bee_size": 1.2,
+  "flowers": 40,
+  "initials": "AB",
+  "months": "names",
+  "stats": true
+}
+```
+
 | Impostazione | Valori | Predefinito |
 |---|---|---|
 | `bee` | `honey`, `bumble`, `night` | `honey` |

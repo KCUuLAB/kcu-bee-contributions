@@ -37,6 +37,21 @@ Jede Zelle ist ein echter Tag. Kein Token, kein Server, kein Tracking: Eine Pyth
 
 Lege eine `bee.json` an und verweise mit `config: bee.json` darauf. Jede Einstellung ist optional.
 
+Ein vollständiges Beispiel:
+
+```json
+{
+  "bee": "bumble",
+  "hive": "skep",
+  "speed": 0.8,
+  "bee_size": 1.2,
+  "flowers": 40,
+  "initials": "AB",
+  "months": "names",
+  "stats": true
+}
+```
+
 | Einstellung | Werte | Standard |
 |---|---|---|
 | `bee` | `honey`, `bumble`, `night` | `honey` |

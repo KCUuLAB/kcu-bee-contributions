@@ -37,6 +37,21 @@ Every cell is a real day. No token, no server, no tracking: one Python file read
 
 Create a `bee.json` and point to it with `config: bee.json`. Every setting is optional.
 
+A complete example:
+
+```json
+{
+  "bee": "bumble",
+  "hive": "skep",
+  "speed": 0.8,
+  "bee_size": 1.2,
+  "flowers": 40,
+  "initials": "AB",
+  "months": "names",
+  "stats": true
+}
+```
+
 | Setting | Values | Default |
 |---|---|---|
 | `bee` | `honey`, `bumble`, `night` | `honey` |
