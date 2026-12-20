@@ -6,7 +6,7 @@
 
 **Uma abelha voa sobre o teu calendário de contribuições, recolhe pólen nos dias em que trabalhaste e leva-o para casa.**
 
-[English](README.md) · **Português (Portugal)**
+[English](README.md) · **Português (Portugal)** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md)
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="examples/honey/bee-static.svg">

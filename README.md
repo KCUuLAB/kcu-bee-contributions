@@ -6,7 +6,7 @@
 
 **A bee flies over your real contribution calendar, collects pollen on the days you worked and takes it home.**
 
-**English** · [Português (Portugal)](README.pt-PT.md)
+**English** · [Português (Portugal)](README.pt-PT.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md)
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="examples/honey/bee-static.svg">
